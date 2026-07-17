@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, lazy, Suspense } from "react";
+import { useEffect, useRef, lazy, Suspense } from "react";
 import { useTranslation } from "react-i18next";
 import { InfoHero } from "../constants";
 import { TypeAnimation } from "react-type-animation";
@@ -129,9 +129,7 @@ const Hero = () => {
             <a
               ref={ctaRef}
               href={InfoHero.resume}
-              download
-              target="_blank"
-              rel="noopener noreferrer"
+              download={t("hero.resumeFileName")}
               className="mt-2 mb-10 bg-white rounded-full px-7 py-3 text-sm font-medium text-stone-800 shadow-lg transition-all duration-300 hover:bg-stone-200 active:scale-95 opacity-0"
             >
               {t("hero.cta")}

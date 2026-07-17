@@ -1,5 +1,3 @@
-﻿import resumeFile from "../assets/Resume.pdf";
-
 export const PROJECT_IMAGES = {
   project1: "https://raw.githubusercontent.com/JENNAH-IMAD/Portfolio/refs/heads/main/src/assets/projects/project-1.jpg",
   project2: "https://raw.githubusercontent.com/JENNAH-IMAD/Portfolio/refs/heads/main/src/assets/projects/project-2.jpg",
@@ -14,7 +12,7 @@ export const InfoHero = {
   logo: "https://raw.githubusercontent.com/JENNAH-IMAD/Portfolio/refs/heads/main/src/assets/logo.png",
   photo: "https://raw.githubusercontent.com/JENNAH-IMAD/Portfolio/refs/heads/main/src/assets/photo.jpg",
   slogo: "https://raw.githubusercontent.com/JENNAH-IMAD/Portfolio/refs/heads/main/src/assets/slogo.png",
-  resume: resumeFile,
+  resume: "/Portfolio/Resume.pdf",
 };
 
 export const CERTIFICATIONS_IMAGES = {
