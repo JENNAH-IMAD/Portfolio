@@ -1,6 +1,6 @@
 ﻿# Jennah Imad - Portfolio
 
-A modern, fully responsive personal portfolio built with React 18, Vite, Tailwind CSS, GSAP, Lenis, and React Three Fiber.
+A bilingual personal portfolio built with React 18, Vite, Tailwind CSS, and i18next.
 
 Live site: https://jennah-imad.github.io/Portfolio/
 
@@ -11,32 +11,9 @@ Live site: https://jennah-imad.github.io/Portfolio/
 - Internationalization (i18n) with i18next + react-i18next (FR default, EN)
 - Language switcher in the navbar with localStorage persistence
 - SEO meta tags updated dynamically on language change
-- Smooth scrolling with Lenis + GSAP ScrollTrigger sync (disabled on touch devices for native mobile scroll)
-- Preloader with 3D letter cascade animation
-- Custom cursor (dot + ring) with GSAP tracking - desktop only
-- 3D interactive hero background with stars and bloom effect
-- Infinite scrolling marquee text bands
-- Scroll-triggered animations on every section (titles, underlines, subtitles, cards)
-- 3D tilt hover effect on project cards
-- Infinite horizontal scroll for certifications
-- Sticky skills panel alongside experience cards (compact layout)
-- Responsive design - mobile-first approach
-- Reduced motion support
-
----
-
-## Sections
-
-| Section | Description |
-|---|---|
-| Hero | 3D star canvas, animated name reveal, typing role, scroll indicator |
-| About | Background story with highlighted tech badges in styled cards |
-| Technologies | Animated icon grid with floating breathing effect |
-| Timeline | Career timeline 2020-2025 (vertical mobile, horizontal desktop) |
-| Experience | 2-column layout: experience cards (left) + sticky skills panel (right) |
-| Projects | 3D tilt project cards with GitHub + Live Preview links |
-| Certifications | Infinite horizontal scroll carousel with hover overlay |
-| Contact | Styled contact cards with slide-in animation |
+- Responsive navigation with keyboard support
+- CSS title reveal that respects reduced-motion preferences
+- Downloadable PDF résumé
 
 ---
 
@@ -48,7 +25,7 @@ Live site: https://jennah-imad.github.io/Portfolio/
 - DevOps Maturity Assessment - Spring, Angular, MySQL, Chart.js
   GitHub: https://github.com/JENNAH-IMAD/Application-web-de-gestion-des-demandes-des-equipements
 
-- Portfolio - React.js, Tailwind CSS, GSAP, Three.js
+- Portfolio - React.js, Vite, Tailwind CSS, i18next
   GitHub: https://github.com/JENNAH-IMAD/Portfolio | Live: https://jennah-imad.github.io/Portfolio/
 
 - Insect Detection App - Flutter, Python, TensorFlow, CNN
@@ -69,13 +46,12 @@ Live site: https://jennah-imad.github.io/Portfolio/
 
 | Category | Technologies |
 |---|---|
-| Frontend | React 18, Tailwind CSS 3, Framer Motion |
-| Animation | GSAP, ScrollTrigger, Lenis |
-| 3D | React Three Fiber, @react-three/drei, @react-three/postprocessing |
+| Frontend | React 18, Tailwind CSS 3 |
+| Animation | CSS |
 | i18n | i18next, react-i18next, i18next-browser-languagedetector |
 | Build | Vite |
 | Icons | React Icons |
-| Utilities | React Type Animation, prop-types |
+| Utilities | prop-types |
 | Deployment | GitHub Pages (gh-pages) |
 
 ---
@@ -116,9 +92,7 @@ Available at http://localhost:5173/Portfolio
 src/
 |-- assets/              # Images, PDF resume, logos
 |   |-- projects/        # Project & certification screenshots
-|-- components/          # One component per page section
-|-- hooks/               # Custom hooks (GSAP, Lenis, etc.)
-|-- constants/           # Static assets and metadata
+|-- constants/           # Project, certificate, and contact metadata
 |-- locales/             # i18n translations (fr/en)
 |-- i18n.js              # i18n configuration
 |-- App.jsx

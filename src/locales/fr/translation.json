@@ -1,4 +1,4 @@
-﻿{
+{
   "meta": {
     "title": "ImFix | Jennah Imad",
     "description": "Portfolio full-stack de Jennah Imad, avec projets, expériences et certifications en développement logiciel.",
@@ -224,6 +224,10 @@
       {
         "label": "Méthodologie",
         "items": ["Agile", "Scrum", "UML", "MERISE"]
+      },
+      {
+        "label": "Outils",
+        "items": ["PHP", "Figma"]
       }
     ]
   },
@@ -364,8 +368,15 @@
   "footer": {
     "credits": "CRÉDITS",
     "copyright": "© 2024-{{year}} | ImFix"
+  },
+  "redesign": {
+    "navigation": "Navigation principale",
+    "fr": "Français",
+    "en": "Anglais",
+    "skip": "Aller au contenu",
+    "role": "Développeur full-stack",
+    "seeProjects": "Voir mes projets",
+    "projectsIntro": "Applications web et mobiles, de la conception au déploiement.",
+    "backToTop": "Retour en haut"
   }
 }
-
-
-
